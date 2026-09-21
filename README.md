@@ -45,8 +45,8 @@ You can click the Preview link to take a look at your changes.
           
 </p>
 
-## Upcoming Projects :
-<p>No Upcoming Projects Yet...</p>
+<!---## Upcoming Projects :
+<p>No Upcoming Projects Yet...</p>--->
 
 <!----1. Nexify : 
   > A platform where we can do various file conversions.  
