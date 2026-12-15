@@ -46,11 +46,11 @@ const ayush = {
 
 <div align="center">
 
-### `01` — FRONTEND ENGINEERING
+### `01` — FRONTEND 
 
 <img src="https://skillicons.dev/icons?i=html,css,js,react,typescript&theme=dark" />
 
-### `02` — BACKEND ENGINEERING
+### `02` — BACKEND 
 
 <img src="https://skillicons.dev/icons?i=python,nodejs&theme=dark" />
 
