@@ -36,7 +36,7 @@ const ayush = {
     role: "Full Stack Developer",
     interests: ["Web Development", "AI", "Open Source"],
     philosophy: "Build > Experiment > Learn > Improve",
-    currentlyBuilding: ["AtmoPulse MCP", "AtmoPulse Node Package"]
+    currentlyplanningtoBuild: ["AtmoPulse MCP", "AtmoPulse Node Package"]
 };
 ```
 
